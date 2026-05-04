@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "title": "Masa Depan Artificial Intelligence",
+    "category": "Technology",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1200&auto=format&fit=crop",
+    "content": "Artificial Intelligence berkembang sangat cepat dan mulai digunakan di berbagai industri seperti kesehatan, pendidikan, dan bisnis.",
+    "ratings": [
+      5,
+      4,
+      5
+    ],
+    "notes": [
+      {
+        "name": "Andi",
+        "message": "Artikel sangat menarik dan modern"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Belajar Web Development Modern",
+    "category": "Programming",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop",
+    "content": "Frontend modern sekarang banyak menggunakan React, API, dan desain interaktif untuk membuat website yang cepat dan menarik.",
+    "ratings": [
+      5,
+      5,
+      4,
+      4
+    ],
+    "notes": [
+      {
+        "name": "yolandra",
+        "message": "mantap"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Blockchain dan Masa Depan Finansial",
+    "category": "Blockchain",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=1200&auto=format&fit=crop",
+    "content": "Blockchain menghadirkan sistem transaksi digital yang transparan, aman, dan terdesentralisasi.",
+    "ratings": [
+      5,
+      4,
+      5
+    ],
+    "notes": []
+  },
+  {
+    "id": 4,
+    "title": "Mengapa Cyber Security Sangat Penting",
+    "category": "Security",
+    "author": "Admin",
+    "image": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?q=80&w=1200&auto=format&fit=crop",
+    "content": "Cyber security menjadi salah satu bidang paling penting di era digital karena meningkatnya ancaman hacker dan pencurian data.",
+    "ratings": [
+      5,
+      5
+    ],
+    "notes": []
+  }
+]
